@@ -1,6 +1,6 @@
 # STRM-AC: stereo audio encryption that survives noise, packet loss and compression
 
-Python code for the 6D symplectic twist ring map (6D-STRM) and the audio cipher STRM-AC built on it.
+Code for the paper "Noise-Tolerant Stereo Audio Encryption Based on a Six-Dimensional Symplectic Hyperchaotic Map" by Furqan Ahmad: the 6D symplectic twist ring map (6D-STRM) and the audio cipher STRM-AC built on it.
 
 ## Install and run
 
