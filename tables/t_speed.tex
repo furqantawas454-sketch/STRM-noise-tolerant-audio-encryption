@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Encryption and decryption time in seconds.}\label{tab:speed}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Format & Length (s) & Enc., file & Dec., file & RTF, file & Enc., live & Dec., live & RTF, live \\
+\midrule
+8 kHz mono & 10 & 0.004 & 0.004 & 0.0004 & 0.004 & 0.004 & 0.0004 \\
+8 kHz mono & 60 & 0.023 & 0.024 & 0.0004 & 0.024 & 0.024 & 0.0004 \\
+16 kHz mono & 10 & 0.007 & 0.007 & 0.0007 & 0.007 & 0.008 & 0.0007 \\
+16 kHz mono & 60 & 0.046 & 0.048 & 0.0008 & 0.045 & 0.046 & 0.0007 \\
+44.1 kHz stereo & 10 & 0.041 & 0.044 & 0.0041 & 0.042 & 0.043 & 0.0042 \\
+44.1 kHz stereo & 30 & 0.128 & 0.139 & 0.0043 & 0.130 & 0.140 & 0.0043 \\
+44.1 kHz stereo & 60 & 0.292 & 0.286 & 0.0049 & 0.283 & 0.296 & 0.0047 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize Best of three runs. Python 3 with NumPy and Numba, 4 cores, Intel Xeon. RTF: encryption time divided by the length of the audio.}
+\end{table}

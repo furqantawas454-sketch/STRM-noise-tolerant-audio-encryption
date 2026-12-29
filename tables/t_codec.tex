@@ -1,0 +1,22 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Audio SNR (dB) after the cipher has been compressed and decompressed.}\label{tab:codec}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+Coder & Set & Real & Channel & MU1 & MU2 & MU3 & EN4 & Mean & AES-CTR & XOR chain \\
+\midrule
+Vorbis & 500 & 526 & 29.2 & 27.5 & 29.7 & 30.2 & 29.4 & \textbf{29.2} & -6.5 & -9.0 \\
+Vorbis & 400 & 479 & 25.6 & 24.4 & 26.5 & 27.1 & 26.4 & \textbf{26.1} & -8.2 & -10.4 \\
+Vorbis & 320 & 446 & 23.9 & 22.9 & 25.1 & 25.6 & 24.7 & \textbf{24.6} & -9.0 & -11.2 \\
+Opus & 510 & 516 & 10.0 & 11.2 & 13.3 & 15.1 & 12.9 & \textbf{13.1} & -14.6 & -15.5 \\
+Opus & 384 & 388 & 10.0 & 11.2 & 13.4 & 15.0 & 12.8 & \textbf{13.1} & -14.6 & -15.6 \\
+AAC & 512 & 386 & 19.6 & 18.7 & 20.4 & 22.1 & 23.1 & \textbf{21.1} & -10.6 & -12.6 \\
+AAC & 384 & 382 & 17.7 & 17.4 & 18.9 & 20.8 & 22.1 & \textbf{19.8} & -11.6 & -13.4 \\
+AAC & 320 & 325 & 15.4 & 15.6 & 17.1 & 18.9 & 18.9 & \textbf{17.6} & -12.6 & -14.3 \\
+MP3 & 320 & 324 & 9.7 & 11.1 & 13.0 & 14.8 & 12.6 & \textbf{12.9} & -14.6 & -15.8 \\
+MP3 & 256 & 259 & 7.9 & 9.0 & 10.9 & 13.0 & 10.6 & \textbf{10.9} & -15.2 & -16.4 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize Set and Real: requested and measured bit rate in kbit/s; uncompressed stereo audio at 44.1~kHz needs 1,411~kbit/s. Channel: SNR of the cipher after the coder (dB). Mean: proposed cipher. The last two columns are means for the other ciphers. First 5~s of each clip.}
+\end{table}

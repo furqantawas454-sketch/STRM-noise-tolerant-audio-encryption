@@ -1,0 +1,28 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Audio SNR (dB) after decryption when packets of the cipher are lost.}\label{tab:loss}
+\begin{tabular}{lrrrrrr}
+\toprule
+Clip or cipher & 1\% & 5\% & 10\% & 20\% & 30\% & 40\% \\
+\midrule
+SP1 & 50.4 & 40.9 & 38.0 & 33.2 & 28.8 & 23.0 \\
+SP2 & 44.6 & 32.8 & 29.6 & 23.8 & 19.6 & 17.3 \\
+SP3 & $\infty$ & 32.0 & 31.8 & 24.3 & 21.7 & 12.7 \\
+MU1 & 63.9 & 52.9 & 47.0 & 40.3 & 35.9 & 27.0 \\
+MU2 & 68.3 & 57.3 & 53.1 & 46.0 & 40.9 & 27.2 \\
+MU3 & 58.8 & 38.3 & 34.9 & 29.1 & 24.2 & 21.7 \\
+EN1 & $\infty$ & 55.9 & 42.1 & 41.5 & 38.2 & 31.5 \\
+EN2 & 85.8 & 47.5 & 36.5 & 24.9 & 20.4 & 13.9 \\
+EN3 & 62.7 & 53.1 & 51.0 & 47.3 & 44.5 & 40.0 \\
+EN4 & 69.3 & 55.4 & 52.6 & 46.0 & 43.9 & 24.6 \\
+EN5 & 64.0 & 53.6 & 50.5 & 46.9 & 45.2 & 42.6 \\
+\midrule
+Proposed, mean & $\infty$ & 47.2 & 42.5 & 36.7 & 33.0 & 25.6 \\
+Proposed, ChaCha20, mean & $\infty$ & 47.1 & 42.3 & 36.7 & 33.0 & 25.6 \\
+AES-CTR, mean & $\infty$ & 16.2 & 12.9 & 9.1 & 7.4 & 4.9 \\
+XOR chain, mean & $\infty$ & 46.7 & 42.3 & 36.6 & 32.8 & 26.6 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize Columns: share of lost packets, mean of two random patterns. All ciphers use the same method to fill the missing samples. Lower part: mean over the 11 clips. $\infty$: only silent parts were lost, or nothing, so the audio is exact.}
+\end{table}

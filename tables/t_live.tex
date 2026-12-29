@@ -1,0 +1,14 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Mean audio SNR (dB) when the repair sees the whole recording or only a few frames.}\label{tab:live}
+\begin{tabular}{lrrrrrr}
+\toprule
+Repair & Noise 40 dB & 30 dB & 20 dB & 10 dB & 5\% lost & 20\% lost \\
+\midrule
+Whole recording & 37.5 & 28.8 & 20.3 & 12.1 & 47.7 & 36.8 \\
+Frame by frame & 37.5 & 28.8 & 20.3 & 12.1 & 47.7 & 36.8 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize Mean over the 11 clips, one random pattern each. Frame by frame: every frame is repaired with the frame before and the frame after it; the noise level comes from the known zeros of these frames and of up to 19 earlier ones.}
+\end{table}

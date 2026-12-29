@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Complexity of the 6D-STRM and of well-known maps. Higher values mean a less regular signal.}\label{tab:sampen}
+\begin{tabular}{llrrr}
+\toprule
+Map & Dim. & SE & PE & SampEn \\
+\midrule
+Logistic map \cite{may1976} & 1D & 0.943 & 0.677 & 0.641 \\
+H\'enon map \cite{henon1976} & 2D & 0.902 & 0.612 & 0.457 \\
+2D-SLMM \cite{hua2015slmm} & 2D & 0.926 & 0.717 & 0.811 \\
+2D-LSCM \cite{hua2018lscm} & 2D & 0.941 & 0.971 & 1.222 \\
+Standard map, $K=6.9$ \cite{chirikov1979} & 2D & 0.935 & 0.979 & 1.076 \\
+\textbf{6D-STRM (proposed)} & 6D & 0.939 & 0.996 & 2.107 \\
+\midrule
+Uniform random numbers & -- & 0.941 & 0.996 & 2.179 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize First state variable, 3,000 values. SampEn with $m=2$ and $r=0.2$ standard deviations. The last row is the reference for a random signal.}
+\end{table}

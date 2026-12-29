@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Key sensitivity: one bit of the key or the nonce is flipped.}\label{tab:keysens}
+\begin{tabular}{lrrrr}
+\toprule
+Changed bit & NSCR (\%) & UACI (\%) & SNR (dB) & Correlation \\
+\midrule
+Key bit 0 & 99.9976 & 33.3101 & -4.90 & -0.0012 \\
+Key bit 89 & 99.9982 & 33.2786 & -4.29 & -0.0012 \\
+Key bit 191 & 99.9982 & 33.3519 & -4.13 & -0.0047 \\
+Key bit 247 & 99.9982 & 33.3098 & -4.25 & -0.0006 \\
+Nonce bit 52 & 100.0000 & 33.3740 & -4.68 & 0.0029 \\
+All 256 key bits, mean & 99.9985 & 33.3504 & -- & -- \\
+All 256 key bits, smallest & 99.9920 & 33.0368 & -- & -- \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize NSCR and UACI compare the two cipher files. SNR and correlation compare the original with the audio decrypted under the changed key. The first five rows use SP1 and the last two its first 3 s.}
+\end{table}

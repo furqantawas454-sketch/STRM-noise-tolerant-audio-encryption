@@ -1,0 +1,15 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Chosen-audio attack with two chosen signals when the nonce is repeated.}\label{tab:cpa}
+\begin{tabular}{lrrrr}
+\toprule
+Clip & No tag: recovered (\%) & No tag: SNR (dB) & With tag: recovered (\%) & With tag: SNR (dB) \\
+\midrule
+SP1 & 100.000 & $\infty$ & 0.001 & -0.50 \\
+MU1 & 100.000 & $\infty$ & 0.001 & -0.79 \\
+EN4 & 100.000 & $\infty$ & 0.014 & -0.96 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize No tag: the same cipher without the audio tag. With tag: the proposed cipher. Recovered: share of the non-zero samples that the attacker gets exactly right.}
+\end{table}

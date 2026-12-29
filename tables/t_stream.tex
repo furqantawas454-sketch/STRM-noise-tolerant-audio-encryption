@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Tests of the raw keystream of the 6D-STRM.}\label{tab:stream}
+\begin{tabular}{lrr}
+\toprule
+Test & Result & Random data \\
+\midrule
+Words tested & 12,000,000 & -- \\
+$\chi^2$ test, 65,536 values, $p$ & 0.272 & above 0.05 \\
+$\chi^2$ test, neighbouring high bytes, $p$ & 0.924 & above 0.05 \\
+Largest $|r|$, lags 1--50 & 0.00070 & below 0.00101 \\
+Largest bit bias & 0.00020 & below 0.00051 \\
+Largest $|r|$ between 200 frames & 0.0366 & below 0.0429 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize 1,000 frames of 12,000 words, each frame with its own seed. The bounds are about what random data stay below.}
+\end{table}

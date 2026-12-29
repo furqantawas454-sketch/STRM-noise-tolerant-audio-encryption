@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Mean audio SNR (dB) when one part of the cipher is removed.}\label{tab:ablation}
+\begin{tabular}{lrrrrr}
+\toprule
+Version & Noise 40 dB & Noise 20 dB & 5\% lost & 20\% lost & Vorbis \\
+\midrule
+Full cipher & 36.8 & 19.8 & 46.0 & 34.5 & 28.6 \\
+Without the gain step & 26.4 & 9.1 & 46.0 & 34.4 & 17.6 \\
+Without the shuffle & 36.9 & 19.7 & 15.0 & 7.6 & 29.0 \\
+Without the repair & 31.4 & 14.2 & 12.7 & 6.7 & 22.6 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize Mean over SP1, SP2, MU1, MU3, EN1 and EN4 (first 5~s). Vorbis: 500~kbit/s for stereo and 240~kbit/s for mono, 44.1~kHz clips only. Without the repair, lost samples are set to zero.}
+\end{table}
